@@ -6,9 +6,9 @@
     "may_promote": false,
     "requires_ledger_review": true
   },
-  "generated_at": "2026-12-05T09:25:26.852133Z",
+  "generated_at": "2026-12-06T09:25:14.256925Z",
   "manifest_version": "1.0.0",
-  "producer_commit": "638ed132de55759d9a5027921cbbee52fdafa5c4",
+  "producer_commit": "895ab883b37add0753037b1abb2e04fc472c8a2a",
   "producer_repository": "StegVerse-Labs/Administrations",
   "records": [
     {
